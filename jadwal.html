@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Jadwal</title>
+  <style>
+    :root{ --accent:#e7e2ff }      /* ungu lembut */
+    .label{background:var(--accent);padding:6px 10px;border-radius:999px;display:inline-block;font-weight:600}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+    .card{background:#fff;border-radius:16px;padding:14px;box-shadow:0 8px 18px rgba(0,0,0,.05)}
+    .day{font-weight:700;margin:0 0 6px}
+    .list{margin:0;padding-left:18px;color:#4b5563}
+  </style>
+</head>
+<body>
+  <div class="section">
+    <h2 style="margin:0">Jadwal Kuliah</h2>
+    <p>Setiap hari aku punya jadwal kuliah yang cukup padat, tapi tetap menyenangkan. 
+      Dengan mengatur waktu dan menjaga semangat, semua kegiatan bisa dijalani dengan lebih ringan dan teratur.</p>
+
+    <div class="grid">
+      <div class="card">
+        <p class="day">Senin</p>
+        <ul class="list">
+          <li>Basis Data (09.35–12.10)</li>
+          <li>Penelitian Matematika (15.45–19.55)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p class="day">Selasa</p>
+        <ul class="list">
+          <li>Pendidikan Kewarganegaraan Pancasila (13.10–14.50)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p class="day">Rabu</p>
+        <ul class="list">
+          <li>AI (Kecerdasan Buatan) (13.10–15.45)</li>
+          <li>Entrepreneur Matematika (15.45–19.55)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p class="day">Kamis</p>
+        <ul class="list">
+          <li>Fungsi Kompleks (07.00–09.35)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p class="day">Jumat</p>
+        <ul class="list">
+          <li>Pemrogaman Web(07.00–09.35)</li>
+        </ul>
+        <ul class="list">
+          <li>Analisis Deret Waktu (13.10–15.45)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
